@@ -17,7 +17,7 @@ step4：重复step2,3，直至完成score_list中所有值作为阈值下的ROC�
 step5: 根据ROC绘制折现图。  
 step6: 计算AUC值，AUC值越大越好。  
 ### 可视化  
-<img src="./roc.png" alt="roc curve" width=300>  
+<img src="./roc.png" alt="roc curve" width=500>  
 
 ### Inference  
 - https://zhuanlan.zhihu.com/p/349516115
